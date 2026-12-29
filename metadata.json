@@ -1,0 +1,6 @@
+{
+  "name": "Enclave — Local Privacy AI",
+  "description": "100% on-device privacy-preserving AI chatbot with local PII detection and masking, AES-256-GCM encrypted history and document indexing, user-controlled retention, and offline inference.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
